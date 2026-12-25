@@ -21,6 +21,16 @@ A console-based banking application that allows users to manage a bank account t
 
  **Concepts Used:** Random Numbers, Do-While loops, Conditional Statements
 
+ ### 3. Students Record System
+ A console based system to add, view and search student records using roll number.
+
+ **Features:**
+ - Add new student with name, roll number and marks.
+ - View list of all students.
+ - Search student by roll number.
+
+ **Concepts Used:** Structures, Array of Structures, Loops, Conditional Statements
+
  ## How to Run
  1. Compile the program using GCC:
  `gcc 01_bank_account_system.c -o bank`

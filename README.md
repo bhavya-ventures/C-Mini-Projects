@@ -11,6 +11,16 @@ A console-based banking application that allows users to manage a bank account t
 
  **Concepts used:** structures, Functions, Switch case, Loops, Conditional Statements
 
+ ###2. Number Guessing Game
+ A fun console game where the computer picks a random number between 1 to 100, and player has to guess it with "Too high" and "Too low" hints.
+
+ **Features:**
+ - Random Number Generation
+ - Hint after every guess
+ - Counts total attempts
+
+ **Concepts Used:** Random Numbers, Do-While loops, Conditional Statements
+
  ## How to Run
  1. Compile the program using GCC:
  `gcc 01_bank_account_system.c -o bank`

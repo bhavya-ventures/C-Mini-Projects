@@ -42,6 +42,21 @@ A console-based banking application that allows users to manage a bank account t
 
  **Concepts Used:** Structures, File Handling, Loops, Conditional Statements.
 
+ ### 5. File Compressor
+- Compress text files using Run-Length Encoding (RLE).
+- Decompress back to the original file.
+- Shows original size, compressed size, and space saved %.
+
+**Concepts Used:** File Handling, Functions, Loops, Menu-Driven Program.
+
+### 6. Huffman File Compressor
+- Compress text files using Huffman Coding, a real lossless compression algorithm.
+- Frequent characters get shorter binary codes, rare characters get longer codes.
+- Decompress back to the exact original file.
+- Stores frequency table in the compressed file to rebuild the Huffman tree.
+
+**Concepts Used:** Binary Tree, Recursion, Dynamic Memory Allocation (malloc), Bitwise Operations, Binary File Handling.
+
  ## How to Run
  1. Compile the program using GCC:
  `gcc file_name.c -o program`

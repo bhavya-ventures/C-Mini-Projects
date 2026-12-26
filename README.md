@@ -31,6 +31,17 @@ A console-based banking application that allows users to manage a bank account t
 
  **Concepts Used:** Structures, Array of Structures, Loops, Conditional Statements
 
+ ### 4. Expense Tracker
+ A console based system to add and view daily expenses. Expenses are saved in a file, so they stay even after the program is closed.
+
+ **Features:**
+ - Add new expense with category, item name and amount.
+ - View list of all expenses.
+ - See total amount spent.
+ - See total spent on a single category.
+
+ **Concepts Used:** Structures, File Handling, Loops, Conditional Statements.
+
  ## How to Run
  1. Compile the program using GCC:
  `gcc 01_bank_account_system.c -o bank`

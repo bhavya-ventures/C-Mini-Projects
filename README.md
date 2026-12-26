@@ -44,10 +44,9 @@ A console-based banking application that allows users to manage a bank account t
 
  ## How to Run
  1. Compile the program using GCC:
- `gcc 01_bank_account_system.c -o bank`
+ `gcc file_name.c -o program`
  2. Run the executable:
- `./bank`
-
+   `.\program`
  ## Author
 
  **Bhavya**
